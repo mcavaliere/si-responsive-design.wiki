@@ -14,7 +14,7 @@ Responsive design's answer to this problem: make your web pages "respond" to any
 
 
 ### Essential CSS Concepts
-- [Media Queries](https://code.tutsplus.com/tutorials/quick-tip-a-crash-course-in-css-media-queries--net-14531) (for Responsiveness)
+- [Media Queries](https://code.tutsplus.com/tutorials/quick-tip-a-crash-course-in-css-media-queries--net-14531) 
 - The [viewport meta tag](https://www.w3schools.com/css/css_rwd_viewport.asp).
 - Percentage widths (where applicable)
 - Small # of breakpoints
