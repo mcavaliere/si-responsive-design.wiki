@@ -1,8 +1,17 @@
-## Course Outline
-
-
-
 **More resources for the class can be found in [the course CodePen](http://codepen.io/mcavaliere/pen/mWPEXM).**
+
+***
+
+## What is Responsive Design? 
+
+Problem: people view the web with all different devices. Laptops, smartphones, tablets. All different screen sizes and shapes. 
+
+You can't always predict what current devices will use. You definitely can't predict what devices will exist in the future since they come out often. 
+
+Responsive design's answer to this problem: make your web pages "respond" to any resizing of the screen, so that they look good on anything. 
+
+
+
 
 ***
 
@@ -24,12 +33,9 @@
 
 ### Essential CSS Concepts
 - [Media Queries](https://code.tutsplus.com/tutorials/quick-tip-a-crash-course-in-css-media-queries--net-14531) (for Responsiveness)
+- The [viewport meta tag](https://www.w3schools.com/css/css_rwd_viewport.asp).
 
 
-### HTML/CSS Best Practices
-
-- Media Queries
-- Have a viewport `meta` tag
 
 ### CSS Best Practices
 
