@@ -17,7 +17,7 @@ Responsive design's answer to this problem: make your web pages "respond" to any
 - [Media Queries](https://code.tutsplus.com/tutorials/quick-tip-a-crash-course-in-css-media-queries--net-14531) 
   - Small # of breakpoints
 - The [viewport meta tag](https://www.w3schools.com/css/css_rwd_viewport.asp).
-- ```box-sizing: border-box```
+- [```box-sizing: border-box```](https://www.w3schools.com/css/css3_box-sizing.asp)
 - Percentage widths (for fluid layouts)
 - Design to a grid (12 column default)
 
