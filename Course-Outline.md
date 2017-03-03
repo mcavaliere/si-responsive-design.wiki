@@ -35,9 +35,9 @@ Responsive design's answer to this problem: make your web pages "respond" to any
 ### Using frameworks
 
 - Common frameworks
-    - Bootstrap
-    - Foundation
-    - PureCSS
+    - [Bootstrap](http://getbootstrap.com/)
+    - [Foundation](http://foundation.zurb.com/)
+    - [PureCSS](https://purecss.io/)
 
 
 ### Bootstrap Essentials
