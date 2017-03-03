@@ -40,6 +40,9 @@ Responsive design's answer to this problem: make your web pages "respond" to any
     - PureCSS
 
 
-### Bootstrap Basics
+### Bootstrap Essentials
 
 - Columns
+- SASS / LESS
+- Media query mixins
+
