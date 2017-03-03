@@ -10,39 +10,27 @@ You can't always predict what current devices will use. You definitely can't pre
 
 Responsive design's answer to this problem: make your web pages "respond" to any resizing of the screen, so that they look good on anything. 
 
-
-
-
 ***
 
-### Responsive Design Concepts
-
-- Assume any device/browser can view your site
-- Not every device really will; use analytics
-- Plan for common device sizes
-- Decide on target devices for each project
-- Design mobile-first
-- Test, test, test
-- Cross-browser support
-    - CanIUse.com
-
-- Test Often
-    - Install Chrome, Firefox, Safari
-    - iOS & Android simulators
-    - [crossbrowsertesting.com](crossbrowsertesting.com), [browserstack.com](browserstack.com), etc
 
 ### Essential CSS Concepts
 - [Media Queries](https://code.tutsplus.com/tutorials/quick-tip-a-crash-course-in-css-media-queries--net-14531) (for Responsiveness)
 - The [viewport meta tag](https://www.w3schools.com/css/css_rwd_viewport.asp).
+- Percentage widths (where applicable)
+- Small # of breakpoints
 
+### Responsive Design Concepts
+- Design mobile-first
+- Plan for common device sizes
+- Decide on target devices for each project
 
+- Test, test, test
+    - The quick test (resize your browser)
+    - Chrome debugger tools
+    - iOS & Android simulators
+    - [crossbrowsertesting.com](crossbrowsertesting.com), [browserstack.com](browserstack.com), etc
 
 ### CSS Best Practices
-
-- Responsiveness
-    - Media queries
-    - Percentage widths (where applicable)
-    - Small # of breakpoints
 
 ### Using frameworks
 
@@ -51,3 +39,7 @@ Responsive design's answer to this problem: make your web pages "respond" to any
     - Foundation
     - PureCSS
 
+
+### Bootstrap Basics
+
+- Columns
