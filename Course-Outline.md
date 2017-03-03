@@ -18,6 +18,7 @@ Responsive design's answer to this problem: make your web pages "respond" to any
 - The [viewport meta tag](https://www.w3schools.com/css/css_rwd_viewport.asp).
 - Percentage widths (where applicable)
 - Small # of breakpoints
+- Design to a grid (12 column default)
 
 ### Responsive Design Concepts
 - Design mobile-first
@@ -29,8 +30,6 @@ Responsive design's answer to this problem: make your web pages "respond" to any
     - Chrome debugger tools
     - iOS & Android simulators
     - [crossbrowsertesting.com](crossbrowsertesting.com), [browserstack.com](browserstack.com), etc
-
-### CSS Best Practices
 
 ### Using frameworks
 
